@@ -16,16 +16,17 @@ function ns.Text(parent, text, font)
 	return t
 end
 
-function ns.Tip(f, title, text)
+function ns.Tip(f, title, text, instant) -- instant: without the wait, for the minimap button
 	f:HookScript("OnEnter", function(self)
 		self.tipWanted = true
-		C_Timer.After(.5, function()
+		local function show()
 			if not self.tipWanted or not self:IsVisible() or not ns.db.tooltips then return end
 			GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
 			GameTooltip:SetText(title, 1, 1, 1)
 			if text then GameTooltip:AddLine(text, .8, .8, .8, true) end
 			GameTooltip:Show()
-		end)
+		end
+		if instant then show() else C_Timer.After(.5, show) end
 	end)
 	f:HookScript("OnLeave", function(self)
 		self.tipWanted = false
