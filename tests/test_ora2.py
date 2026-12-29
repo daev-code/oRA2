@@ -2,7 +2,7 @@
 import re, subprocess, pathlib
 import lupa.lua51 as lupa
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-A = ROOT / "oRA2"
+A = ROOT
 def old_file(path):
     """A file of the untouched 1.12 addon, from the commit this version started from."""
     r = subprocess.run(["git", "-C", str(ROOT), "show", "28a373a7cdf2efb7d48229623b732bf27ddfe518:" + path], capture_output=True)

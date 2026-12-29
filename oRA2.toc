@@ -2,7 +2,8 @@
 ## Title: oRA2 |cff7fff7f(Forever)|r
 ## Notes: Raid tools that talk to oRA2 and CT_RaidAssist users on 1.12
 ## Author: Haste, Ammo and others (oRA2); rewritten for Forever
-## Version: 2.0.17966-forever.1
+## Version: 2.1.0-forever
+## X-Website: https://github.com/daev-code/oRA2
 ## X-Category: Raid
 ## IconTexture: Interface\AddOns\oRA2\Textures\core_enabled
 ## SavedVariables: oRA2DB
