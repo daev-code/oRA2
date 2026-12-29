@@ -1,0 +1,3 @@
+oRA2 2.0 revision 17966 by Haste, Ammo and others, an alternative to CT_RaidAssist (CTRA).
+This version is a rewrite for the Forever client. It keeps oRA2's message format, options and
+defaults; the bar textures and the icon are oRA2's own files. No Ace2 or oRA3 code is included.

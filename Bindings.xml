@@ -1,224 +1,74 @@
 <Bindings>
-	<Binding name="Assist MT1" header="oRA2">
-		if oRAOMainTank then oRAOMainTank:BindingAssist(1) end
-	</Binding>
-	<Binding name="Assist MT2">
-		if oRAOMainTank then oRAOMainTank:BindingAssist(2) end
-	</Binding>
-	<Binding name="Assist MT3">
-		if oRAOMainTank then oRAOMainTank:BindingAssist(3) end
-	</Binding>
-	<Binding name="Assist MT4">
-		if oRAOMainTank then oRAOMainTank:BindingAssist(4) end
-	</Binding>
-	<Binding name="Assist MT5">
-		if oRAOMainTank then oRAOMainTank:BindingAssist(5) end
-	</Binding>
-	<Binding name="Assist MT6">
-		if oRAOMainTank then oRAOMainTank:BindingAssist(6) end
-	</Binding>
-	<Binding name="Assist MT7">
-		if oRAOMainTank then oRAOMainTank:BindingAssist(7) end
-	</Binding>
-	<Binding name="Assist MT8">
-		if oRAOMainTank then oRAOMainTank:BindingAssist(8) end
-	</Binding>
-	<Binding name="Assist MT9">
-		if oRAOMainTank then oRAOMainTank:BindingAssist(9) end
-	</Binding>
-	<Binding name="Assist MT10">
-		if oRAOMainTank then oRAOMainTank:BindingAssist(10) end
-	</Binding>
-
-	<Binding name="Target MT1">
-		if oRAOMainTank then oRAOMainTank:BindingTarget(1) end
-	</Binding>
-	<Binding name="Target MT2">
-		if oRAOMainTank then oRAOMainTank:BindingTarget(2) end
-	</Binding>
-	<Binding name="Target MT3">
-		if oRAOMainTank then oRAOMainTank:BindingTarget(3) end
-	</Binding>
-	<Binding name="Target MT4">
-		if oRAOMainTank then oRAOMainTank:BindingTarget(4) end
-	</Binding>
-	<Binding name="Target MT5">
-		if oRAOMainTank then oRAOMainTank:BindingTarget(5) end
-	</Binding>
-	<Binding name="Target MT6">
-		if oRAOMainTank then oRAOMainTank:BindingTarget(6) end
-	</Binding>
-	<Binding name="Target MT7">
-		if oRAOMainTank then oRAOMainTank:BindingTarget(7) end
-	</Binding>
-	<Binding name="Target MT8">
-		if oRAOMainTank then oRAOMainTank:BindingTarget(8) end
-	</Binding>
-	<Binding name="Target MT9">
-		if oRAOMainTank then oRAOMainTank:BindingTarget(9) end
-	</Binding>
-	<Binding name="Target MT10">
-		if oRAOMainTank then oRAOMainTank:BindingTarget(10) end
-	</Binding>
-
-	<Binding name="Set MT1">
-    if oRALMainTank then oRALMainTank:TooltipClick(1) end
-  </Binding>
-  <Binding name="Set MT2">
-    if oRALMainTank then oRALMainTank:TooltipClick(2) end
-  </Binding>
-  <Binding name="Set MT3">
-    if oRALMainTank then oRALMainTank:TooltipClick(3) end
-  </Binding>
-  <Binding name="Set MT4">
-    if oRALMainTank then oRALMainTank:TooltipClick(4) end
-  </Binding>
-  <Binding name="Set MT5">
-    if oRALMainTank then oRALMainTank:TooltipClick(5) end
-  </Binding>
-  <Binding name="Set MT6">
-    if oRALMainTank then oRALMainTank:TooltipClick(6) end
-  </Binding>
-  <Binding name="Set MT7">
-    if oRALMainTank then oRALMainTank:TooltipClick(7) end
-  </Binding>
-  <Binding name="Set MT8">
-    if oRALMainTank then oRALMainTank:TooltipClick(8) end
-  </Binding>
-  <Binding name="Set MT9">
-    if oRALMainTank then oRALMainTank:TooltipClick(9) end
-  </Binding>
-  <Binding name="Set MT10">
-    if oRALMainTank then oRALMainTank:TooltipClick(10) end
-  </Binding>
-
-  <Binding name="Assist PT1">
-    if oRAOPlayerTarget then oRAOPlayerTarget:BindingAssist(1) end
-  </Binding>
-  <Binding name="Assist PT2">
-    if oRAOPlayerTarget then oRAOPlayerTarget:BindingAssist(2) end
-  </Binding>
-  <Binding name="Assist PT3">
-    if oRAOPlayerTarget then oRAOPlayerTarget:BindingAssist(3) end
-  </Binding>
-  <Binding name="Assist PT4">
-    if oRAOPlayerTarget then oRAOPlayerTarget:BindingAssist(4) end
-  </Binding>
-  <Binding name="Assist PT5">
-    if oRAOPlayerTarget then oRAOPlayerTarget:BindingAssist(5) end
-  </Binding>
-  <Binding name="Assist PT6">
-    if oRAOPlayerTarget then oRAOPlayerTarget:BindingAssist(6) end
-  </Binding>
-  <Binding name="Assist PT7">
-    if oRAOPlayerTarget then oRAOPlayerTarget:BindingAssist(7) end
-  </Binding>
-  <Binding name="Assist PT8">
-    if oRAOPlayerTarget then oRAOPlayerTarget:BindingAssist(8) end
-  </Binding>
-  <Binding name="Assist PT9">
-    if oRAOPlayerTarget then oRAOPlayerTarget:BindingAssist(9) end
-  </Binding>
-  <Binding name="Assist PT10">
-    if oRAOPlayerTarget then oRAOPlayerTarget:BindingAssist(10) end
-  </Binding>
-
-	<Binding name="Target PT1">
-		if oRAOPlayerTarget then oRAOPlayerTarget:BindingTarget(1) end
-	</Binding>
-	<Binding name="Target PT2">
-		if oRAOPlayerTarget then oRAOPlayerTarget:BindingTarget(2) end
-	</Binding>
-	<Binding name="Target PT3">
-		if oRAOPlayerTarget then oRAOPlayerTarget:BindingTarget(3) end
-	</Binding>
-	<Binding name="Target PT4">
-		if oRAOPlayerTarget then oRAOPlayerTarget:BindingTarget(4) end
-	</Binding>
-	<Binding name="Target PT5">
-		if oRAOPlayerTarget then oRAOPlayerTarget:BindingTarget(5) end
-	</Binding>
-	<Binding name="Target PT6">
-		if oRAOPlayerTarget then oRAOPlayerTarget:BindingTarget(6) end
-	</Binding>
-	<Binding name="Target PT7">
-		if oRAOPlayerTarget then oRAOPlayerTarget:BindingTarget(7) end
-	</Binding>
-	<Binding name="Target PT8">
-		if oRAOPlayerTarget then oRAOPlayerTarget:BindingTarget(8) end
-	</Binding>
-	<Binding name="Target PT9">
-		if oRAOPlayerTarget then oRAOPlayerTarget:BindingTarget(9) end
-	</Binding>
-	<Binding name="Target PT10">
-		if oRAOPlayerTarget then oRAOPlayerTarget:BindingTarget(10) end
-	</Binding>
-
-
-  <Binding name="Set PT1">
-    if oRAOPlayerTarget then oRAOPlayerTarget:TooltipClick(1) end
-  </Binding>
-  <Binding name="Set PT2">
-    if oRAOPlayerTarget then oRAOPlayerTarget:TooltipClick(2) end
-  </Binding>
-  <Binding name="Set PT3">
-    if oRAOPlayerTarget then oRAOPlayerTarget:TooltipClick(3) end
-  </Binding>
-  <Binding name="Set PT4">
-    if oRAOPlayerTarget then oRAOPlayerTarget:TooltipClick(4) end
-  </Binding>
-  <Binding name="Set PT5">
-    if oRAOPlayerTarget then oRAOPlayerTarget:TooltipClick(5) end
-  </Binding>
-  <Binding name="Set PT6">
-    if oRAOPlayerTarget then oRAOPlayerTarget:TooltipClick(6) end
-  </Binding>
-  <Binding name="Set PT7">
-    if oRAOPlayerTarget then oRAOPlayerTarget:TooltipClick(7) end
-  </Binding>
-  <Binding name="Set PT8">
-    if oRAOPlayerTarget then oRAOPlayerTarget:TooltipClick(8) end
-  </Binding>
-  <Binding name="Set PT9">
-    if oRAOPlayerTarget then oRAOPlayerTarget:TooltipClick(9) end
-  </Binding>
-  <Binding name="Set PT10">
-    if oRAOPlayerTarget then oRAOPlayerTarget:TooltipClick(10) end
-  </Binding>
-
-  <Binding name="Assign target to MT1">
-    if oRALAssist then oRALAssist:AssignNumber("1") end
-  </Binding>
-  <Binding name="Assign target to MT2">
-    if oRALAssist then oRALAssist:AssignNumber("2") end
-  </Binding>
-  <Binding name="Assign target to MT3">
-    if oRALAssist then oRALAssist:AssignNumber("3") end
-  </Binding>
-  <Binding name="Assign target to MT4">
-    if oRALAssist then oRALAssist:AssignNumber("4") end
-  </Binding>
-  <Binding name="Assign target to MT5">
-    if oRALAssist then oRALAssist:AssignNumber("5") end
-  </Binding>
-  <Binding name="Assign target to MT6">
-    if oRALAssist then oRALAssist:AssignNumber("6") end
-  </Binding>
-  <Binding name="Assign target to MT7">
-    if oRALAssist then oRALAssist:AssignNumber("7") end
-  </Binding>
-  <Binding name="Assign target to MT8">
-    if oRALAssist then oRALAssist:AssignNumber("8") end
-  </Binding>
-  <Binding name="Assign target to MT9">
-    if oRALAssist then oRALAssist:AssignNumber("9") end
-  </Binding>
-  <Binding name="Assign target to MT10">
-    if oRALAssist then oRALAssist:AssignNumber("10") end
-  </Binding>
-  <Binding name="Assign target to free MT">
-    if oRALAssist then oRALAssist:AssignFree() end
-  </Binding>
-
+	<Binding name="ORA2_TOGGLE" category="oRA2">oRA2.ToggleWindow()</Binding>
+	<Binding name="CLICK oRA2AssistMT1:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistMT2:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistMT3:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistMT4:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistMT5:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistMT6:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistMT7:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistMT8:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistMT9:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistMT10:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetMT1:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetMT2:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetMT3:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetMT4:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetMT5:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetMT6:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetMT7:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetMT8:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetMT9:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetMT10:LeftButton" category="oRA2"/>
+	<Binding name="ORA2_SETMT1" category="oRA2">oRA2.ClickTank(1)</Binding>
+	<Binding name="ORA2_SETMT2" category="oRA2">oRA2.ClickTank(2)</Binding>
+	<Binding name="ORA2_SETMT3" category="oRA2">oRA2.ClickTank(3)</Binding>
+	<Binding name="ORA2_SETMT4" category="oRA2">oRA2.ClickTank(4)</Binding>
+	<Binding name="ORA2_SETMT5" category="oRA2">oRA2.ClickTank(5)</Binding>
+	<Binding name="ORA2_SETMT6" category="oRA2">oRA2.ClickTank(6)</Binding>
+	<Binding name="ORA2_SETMT7" category="oRA2">oRA2.ClickTank(7)</Binding>
+	<Binding name="ORA2_SETMT8" category="oRA2">oRA2.ClickTank(8)</Binding>
+	<Binding name="ORA2_SETMT9" category="oRA2">oRA2.ClickTank(9)</Binding>
+	<Binding name="ORA2_SETMT10" category="oRA2">oRA2.ClickTank(10)</Binding>
+	<Binding name="CLICK oRA2AssistPT1:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistPT2:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistPT3:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistPT4:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistPT5:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistPT6:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistPT7:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistPT8:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistPT9:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2AssistPT10:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetPT1:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetPT2:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetPT3:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetPT4:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetPT5:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetPT6:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetPT7:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetPT8:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetPT9:LeftButton" category="oRA2"/>
+	<Binding name="CLICK oRA2TargetPT10:LeftButton" category="oRA2"/>
+	<Binding name="ORA2_SETPT1" category="oRA2">oRA2.ClickPlayer(1)</Binding>
+	<Binding name="ORA2_SETPT2" category="oRA2">oRA2.ClickPlayer(2)</Binding>
+	<Binding name="ORA2_SETPT3" category="oRA2">oRA2.ClickPlayer(3)</Binding>
+	<Binding name="ORA2_SETPT4" category="oRA2">oRA2.ClickPlayer(4)</Binding>
+	<Binding name="ORA2_SETPT5" category="oRA2">oRA2.ClickPlayer(5)</Binding>
+	<Binding name="ORA2_SETPT6" category="oRA2">oRA2.ClickPlayer(6)</Binding>
+	<Binding name="ORA2_SETPT7" category="oRA2">oRA2.ClickPlayer(7)</Binding>
+	<Binding name="ORA2_SETPT8" category="oRA2">oRA2.ClickPlayer(8)</Binding>
+	<Binding name="ORA2_SETPT9" category="oRA2">oRA2.ClickPlayer(9)</Binding>
+	<Binding name="ORA2_SETPT10" category="oRA2">oRA2.ClickPlayer(10)</Binding>
+	<Binding name="ORA2_ASSIGN1" category="oRA2">oRA2.AssignTarget(1)</Binding>
+	<Binding name="ORA2_ASSIGN2" category="oRA2">oRA2.AssignTarget(2)</Binding>
+	<Binding name="ORA2_ASSIGN3" category="oRA2">oRA2.AssignTarget(3)</Binding>
+	<Binding name="ORA2_ASSIGN4" category="oRA2">oRA2.AssignTarget(4)</Binding>
+	<Binding name="ORA2_ASSIGN5" category="oRA2">oRA2.AssignTarget(5)</Binding>
+	<Binding name="ORA2_ASSIGN6" category="oRA2">oRA2.AssignTarget(6)</Binding>
+	<Binding name="ORA2_ASSIGN7" category="oRA2">oRA2.AssignTarget(7)</Binding>
+	<Binding name="ORA2_ASSIGN8" category="oRA2">oRA2.AssignTarget(8)</Binding>
+	<Binding name="ORA2_ASSIGN9" category="oRA2">oRA2.AssignTarget(9)</Binding>
+	<Binding name="ORA2_ASSIGN10" category="oRA2">oRA2.AssignTarget(10)</Binding>
+	<Binding name="ORA2_ASSIGNFREE" category="oRA2">oRA2.AssignTarget()</Binding>
 </Bindings>
-
