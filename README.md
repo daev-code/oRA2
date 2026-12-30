@@ -11,7 +11,8 @@ Raid tools: tanks, ready checks, durability, resistances and cooldowns. For the 
 | Authors | Ammo, Haste and others |
 | Licence | none stated |
 
-This isn't the authors' version. Please report problems with it here, not to them.
+This isn't the authors' version but, at least for now, a quick fix of it. If you want to contribute, please consider
+the original first: see [CONTRIBUTING.md](CONTRIBUTING.md). Problems with our changes belong here, not with the authors.
 
 ## What we changed
 
